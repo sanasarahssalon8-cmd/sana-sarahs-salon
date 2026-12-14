@@ -18,8 +18,8 @@ const BRANCH_LABELS: Record<string, string> = {
 
 const BRANCH_INFO: Record<string, { address: string; phone: string }> = {
   "johar": { address: "J𝐨𝐡𝐚𝐫 𝐁𝐫𝐚𝐧𝐜𝐡: C-104, Block 15 Gulistan-e-Johar", phone: "Call us (Johar Branch): 0300-1283-742" },
-  "north-nazimabad": { address: "𝐍𝐨𝐫𝐭𝐡 𝐍𝐚𝐳𝐢𝐦𝐚𝐛𝐚𝐝: Shop # 1 plot # B-74 Block L North Nazimabad food street opposite shan supermarket near Landikotal Chorangi Karachi", phone: "Call us (North Nazimabad): 021-36610375" },
-  "dha": { address: "𝐃𝐇𝐀 𝐁𝐫𝐚𝐧𝐜𝐡: Shop No 1 Building 3C super Eight apartment ground floor Ittehad lane 5 phase 6 DHA Karachi.", phone: "Call us (DHA Branch): 0335-0292990, 021-35345488" },
+  "north-nazimabad": { address: "𝐍𝐨𝐫𝐭𝐡 𝐍𝐚𝐳𝐢𝐦𝐚𝐛𝐚𝐝: C-25 Block D, Next to Day To Day Bakery, Opp Imam Clinic, Five Star Chowrangi, North Nazimabad, Karachi.", phone: "Call us (North Nazimabad): 021-36610375" },
+  "dha": { address: "𝐃𝐇𝐀 𝐁𝐫𝐚𝐧𝐜𝐡: Plot No 147-C, 8 Khayaban-e-Shaheen, Phase Zulfiqar & Al Murtaza Commercial Area phase 8-A Defence Housing Authority, Karachi.", phone: "Call us (DHA Branch): 0335-0292990, 021-35345488" },
   "tariq-road": { address: "𝐓𝐚𝐫𝐢𝐪 𝐑𝐨𝐚𝐝 𝐁𝐫𝐚𝐧𝐜𝐡: Shop # 2 Dilkusha & Gohar Residency, Plat No  6 Block 3, Delhi Co-operative Housing Society Ltd Besides Swings, Main Tariq Road, Karachi", phone: "Call us (Tariq Road): 0305-8887601, 021- 34540375" },
 };
 
