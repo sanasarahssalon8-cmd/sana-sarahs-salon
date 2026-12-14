@@ -24,7 +24,7 @@ const BRANCH_DATA: Record<
 > = {
   dha: {
     address:
-      "Shop No 1, Building 3C, Super Eight Apartment, Ground Floor, Ittehad Lane 5, Phase 6, DHA, Karachi",
+      "𝐃𝐇𝐀 𝐁𝐫𝐚𝐧𝐜𝐡: Plot No 147-C, 8 Khayaban-e-Shaheen, Phase Zulfiqar & Al Murtaza Commercial Area phase 8-A Defence Housing Authority, Karachi.",
     phones: ["021-35345488", "0335-0292990"],
     mapEmbed: (
       <iframe
@@ -55,7 +55,7 @@ const BRANCH_DATA: Record<
   },
   "north-nazimabad": {
     address:
-      "Shop #1, Plot #B-74, Block L, North Nazimabad (Food Street), Opp. Shan Supermarket, Near Landhi Kotal Chorangi, Karachi",
+      " C-25 Block D, Next to Day To Day Bakery, Opp Imam Clinic, Five Star Chowrangi, North Nazimabad, Karachi.",
     phones: ["021-36610375", "0349-2411424", "0349-3010254"],
     mapEmbed: (
       <iframe
